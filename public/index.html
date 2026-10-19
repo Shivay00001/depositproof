@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d4ed8">
+<title>DepositProof — Move-out Deposit Evidence Pack</title>
+<meta name="description" content="Build a timestamped photo and document evidence pack for your rental deposit return, with deadline tracking and a demand letter generator. Not legal advice.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d4ed8'/%3E%3Ctext x='32' y='44' font-size='32' text-anchor='middle'%3E%F0%9F%97%82%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar">
+    <div class="brand"><span class="brand-ico" aria-hidden="true">🗂️</span><div><h1>DepositProof</h1><p>Move-out deposit evidence pack</p></div></div>
+  </header>
+  <main id="view" aria-live="polite"></main>
+  <nav class="tabbar" aria-label="Main navigation">
+    <button type="button" data-act="tab" data-tab="case"><span class="tico" aria-hidden="true">📝</span>Case</button>
+    <button type="button" data-act="tab" data-tab="rooms"><span class="tico" aria-hidden="true">📸</span>Rooms</button>
+    <button type="button" data-act="tab" data-tab="vault"><span class="tico" aria-hidden="true">🗄️</span>Vault</button>
+    <button type="button" data-act="tab" data-tab="timeline"><span class="tico" aria-hidden="true">⏳</span>Timeline</button>
+    <button type="button" data-act="tab" data-tab="export"><span class="tico" aria-hidden="true">🖨️</span>Export</button>
+  </nav>
+  <footer class="legal-foot">DepositProof is not legal advice. Verify deadlines with an official source. · <a href="https://selfhelp.courts.ca.gov/form/demand-letter-for-security-depos" target="_blank" rel="noopener">CA Courts: demand letter for security deposit guide</a></footer>
+</div>
+
+<input type="file" id="photo-camera" accept="image/*" capture="environment" hidden>
+<input type="file" id="photo-upload" accept="image/*" hidden>
+<input type="file" id="doc-file" hidden>
+<input type="file" id="restore-file" accept="application/json,.json" hidden>
+
+<div id="printRoot" aria-hidden="true"></div>
+
+<div id="lightbox" class="lightbox" hidden>
+  <div class="lb-inner">
+    <img id="lb-img" alt="Evidence photo full view">
+    <p id="lb-cap" class="lb-cap"></p>
+    <button type="button" class="btn btn-primary" id="lb-close">Close</button>
+  </div>
+</div>
+
+<noscript><p style="padding:24px;text-align:center">DepositProof needs JavaScript to build your evidence pack.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>
