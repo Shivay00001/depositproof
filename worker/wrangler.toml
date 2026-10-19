@@ -1,0 +1,9 @@
+name = "depositproof"
+main = "src/index.js"
+compatibility_date = "2026-10-01"
+
+[triggers]
+crons = ["0 9 * * *"]
+
+# Before deploy: wrangler secret put SUPABASE_URL / SUPABASE_SERVICE_KEY / RESEND_API_KEY
+# Static PWA deploys to Cloudflare Pages from ./public (or `wrangler pages deploy public`)
