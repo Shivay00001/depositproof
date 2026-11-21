@@ -1,5 +1,7 @@
 # DepositProof — Move-out security-deposit evidence pack (B2C)
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Mobile-first PWA that helps renters document property condition, preserve a dated
 evidence trail, track jurisdiction deadlines, and generate a demand letter if the
 deposit is withheld. **MVP: California.**
